@@ -1,0 +1,73 @@
+<svg width="100%" height="118" viewBox="0 0 920 118" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#011627"/>
+      <stop offset="100%" stop-color="#07223a"/>
+    </linearGradient>
+    <linearGradient id="topAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1: Current Role -->
+  <g transform="translate(0, 6)">
+    <rect width="218" height="106" rx="10" fill="url(#cardGrad)" stroke="#1e3a5f" stroke-width="1.5"/>
+    <rect width="218" height="3.5" rx="2" fill="url(#topAccent)"/>
+    <text x="109" y="34" text-anchor="middle" fill="#38bdf8"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+          font-size="11" font-weight="700" letter-spacing="1">CURRENT ROLE</text>
+    <text x="109" y="61" text-anchor="middle" fill="#f8fafc"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+          font-size="16" font-weight="700">IT Executive</text>
+    <text x="109" y="83" text-anchor="middle" fill="#94a3b8"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+          font-size="12.5">Varun Motors Pvt Ltd</text>
+  </g>
+
+  <!-- Card 2: Focus Areas -->
+  <g transform="translate(234, 6)">
+    <rect width="218" height="106" rx="10" fill="url(#cardGrad)" stroke="#1e3a5f" stroke-width="1.5"/>
+    <rect width="218" height="3.5" rx="2" fill="url(#topAccent)"/>
+    <text x="109" y="34" text-anchor="middle" fill="#38bdf8"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+          font-size="11" font-weight="700" letter-spacing="1">FOCUS AREAS</text>
+    <text x="109" y="61" text-anchor="middle" fill="#f8fafc"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+          font-size="16" font-weight="700">Networking &amp; VPNs</text>
+    <text x="109" y="83" text-anchor="middle" fill="#94a3b8"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+          font-size="12.5">Automation • Web UI</text>
+  </g>
+
+  <!-- Card 3: Location -->
+  <g transform="translate(468, 6)">
+    <rect width="218" height="106" rx="10" fill="url(#cardGrad)" stroke="#1e3a5f" stroke-width="1.5"/>
+    <rect width="218" height="3.5" rx="2" fill="url(#topAccent)"/>
+    <text x="109" y="34" text-anchor="middle" fill="#38bdf8"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+          font-size="11" font-weight="700" letter-spacing="1">LOCATION</text>
+    <text x="109" y="61" text-anchor="middle" fill="#f8fafc"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+          font-size="16" font-weight="700">India</text>
+    <text x="109" y="83" text-anchor="middle" fill="#94a3b8"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+          font-size="12.5">Open to Connect</text>
+  </g>
+
+  <!-- Card 4: Writing -->
+  <g transform="translate(702, 6)">
+    <rect width="218" height="106" rx="10" fill="url(#cardGrad)" stroke="#1e3a5f" stroke-width="1.5"/>
+    <rect width="218" height="3.5" rx="2" fill="url(#topAccent)"/>
+    <text x="109" y="34" text-anchor="middle" fill="#38bdf8"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+          font-size="11" font-weight="700" letter-spacing="1">WRITING</text>
+    <text x="109" y="61" text-anchor="middle" fill="#f8fafc"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+          font-size="16" font-weight="700">Brain Script</text>
+    <text x="109" y="83" text-anchor="middle" fill="#94a3b8"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+          font-size="12.5">Medium Publication</text>
+  </g>
+</svg>
