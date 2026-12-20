@@ -3,11 +3,6 @@
 <img src="header.svg" alt="Kiran Kumar A Header" width="100%" />
 </p>
 
-<!-- ==================== CUSTOM BANNER GIF ==================== -->
-<p align="center">
-<img src="github%20profile/Brain%20script.gif" alt="Brain Script" width="100%" />
-</p>
-
 <!-- ==================== ANIMATED TYPING INTRO ==================== -->
 <p align="center">
 <a href="https://github.com/kirankumarwq">
@@ -17,18 +12,13 @@
 
 <!-- ==================== QUICK ACTION BADGES ==================== -->
 <p align="center">
-<a href="https://kirankumarwq.github.io/kirankumarwq/">
-<img src="https://img.shields.io/badge/Portfolio-011627?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" />
-</a>
-<a href="https://linkedin.com/in/KiranKumar21">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://medium.com/@Kiran-Kumar">
-<img src="https://img.shields.io/badge/Medium-Brain%20Script-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
-</a>
-<a href="mailto:kirankumar21200211@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
+<a href="https://kirankumarwq.github.io/kirankumarwq/"><img src="https://img.shields.io/badge/Portfolio-0369a1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+&nbsp;&nbsp;
+<a href="https://linkedin.com/in/KiranKumar21"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+&nbsp;&nbsp;
+<a href="https://medium.com/@Kiran-Kumar"><img src="https://img.shields.io/badge/Medium-111827?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+&nbsp;&nbsp;
+<a href="mailto:kirankumar21200211@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <p align="center">
@@ -204,6 +194,18 @@ Web Development: Designing clean, responsive interfaces with React, TypeScript &
 </td>
 </tr>
 </table>
+
+✍️ Writing — Brain Script
+
+<p align="center">
+<a href="https://medium.com/@Kiran-Kumar">
+<img src="github%20profile/Brain%20script.gif" alt="Brain Script — Code Meets Clarity" width="100%" />
+</a>
+</p>
+
+<p align="center">
+I write about web development, practical tech, and simplifying complex concepts on <a href="https://medium.com/@Kiran-Kumar"><b>Brain Script (Medium)</b></a>.
+</p>
 
 🤝 Connect with Me
 
