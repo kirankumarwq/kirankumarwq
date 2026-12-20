@@ -1,982 +1,620 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kiran Kumar | Frontend Developer</title>
-    <meta name="description" content="Professional portfolio of Kiran Kumar, Frontend Developer">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --primary: #3B82F6;
-            --primary-light: #93C5FD;
-            --primary-dark: #1D4ED8;
-            --secondary: #10B981;
-            --accent: #F59E0B;
-            --light: #F8FAFC;
-            --dark: #1E293B;
-            --text: #334155;
-            --text-light: #64748B;
-        }
-        
-        body {
-            font-family: 'Poppins', sans-serif;
-            background-color: #FFFFFF;
-            color: var(--text);
-            scroll-behavior: smooth;
-            line-height: 1.6;
-        }
-        
-        /* Animations */
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-        
-        .animate-fade {
-            animation: fadeIn 0.8s ease-out forwards;
-        }
-        
-        .text-primary {
-            color: var(--primary);
-        }
-        
-        .bg-primary {
-            background-color: var(--primary);
-        }
-        
-        .card {
-            background: white;
-            border-radius: 16px;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
-            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
-            overflow: hidden;
-            border: 1px solid #E2E8F0;
-        }
-        
-        .card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
-        }
-        
-        .nav-link {
-            position: relative;
-            color: var(--text-light);
-            transition: all 0.3s ease;
-        }
-        
-        .nav-link:hover {
-            color: var(--primary);
-        }
-        
-        .nav-link::after {
-            content: '';
-            position: absolute;
-            width: 0;
-            height: 3px;
-            bottom: -5px;
-            left: 0;
-            background: var(--primary);
-            transition: width 0.3s ease;
-            border-radius: 3px;
-        }
-        
-        .nav-link:hover::after {
-            width: 100%;
-        }
-        
-        .skill-badge {
-            background: #F1F5F9;
-            color: var(--text);
-            transition: all 0.2s ease;
-            border-radius: 12px;
-            border: 1px solid #E2E8F0;
-        }
-        
-        .skill-badge:hover {
-            transform: translateY(-3px);
-            background: var(--primary);
-            color: white;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-            border-color: var(--primary);
-        }
-        
-        section {
-            padding: 100px 0;
-        }
-        
-        .text-muted {
-            color: var(--text-light);
-        }
-        
-        /* Custom scrollbar */
-        ::-webkit-scrollbar {
-            width: 8px;
-        }
-        
-        ::-webkit-scrollbar-track {
-            background: #F1F5F9;
-        }
-        
-        ::-webkit-scrollbar-thumb {
-            background: var(--primary);
-            border-radius: 4px;
-        }
-        
-        .section-hidden {
-            opacity: 0;
-            transform: translateY(30px);
-            transition: all 0.8s ease;
-        }
-        
-        .section-show {
-            opacity: 1;
-            transform: translateY(0);
-        }
-        
-        /* Button styles */
-        .btn-primary {
-            background: var(--primary);
-            color: white;
-            transition: all 0.3s ease;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-        }
-        
-        .btn-primary:hover {
-            background: var(--primary-dark);
-            transform: translateY(-3px);
-            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
-        }
-        
-        .btn-outline {
-            border: 2px solid #E2E8F0;
-            transition: all 0.3s ease;
-        }
-        
-        .btn-outline:hover {
-            border-color: var(--primary);
-            color: var(--primary);
-            transform: translateY(-3px);
-        }
-        
-        /* Project card overlay */
-        .project-overlay {
-            position: absolute;
-            inset: 0;
-            background: linear-gradient(to top, rgba(0,0,0,0.7), transparent 50%);
-            opacity: 0;
-            transition: opacity 0.3s ease;
-        }
-        
-        .project-card:hover .project-overlay {
-            opacity: 1;
-        }
-        
-        /* Floating elements */
-        .floating {
-            animation: float 6s ease-in-out infinite;
-        }
-        
-        @keyframes float {
-            0% { transform: translateY(0px); }
-            50% { transform: translateY(-15px); }
-            100% { transform: translateY(0px); }
-        }
-    </style>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>GitHub Profile README Preview — kirankumarwq</title>
+<style>
+  :root {
+    --bg: #0d1117;
+    --card-bg: #0d1117;
+    --subtle-bg: #161b22;
+    --border: #30363d;
+    --text: #e6edf3;
+    --muted: #8b949e;
+    --link: #58a6ff;
+    --accent: #38bdf8;
+    --hr: #21262d;
+  }
+
+  body.light {
+    --bg: #ffffff;
+    --card-bg: #ffffff;
+    --subtle-bg: #f6f8fa;
+    --border: #d0d7de;
+    --text: #1f2328;
+    --muted: #656d76;
+    --link: #0969da;
+    --accent: #0284c7;
+    --hr: #d8dee4;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    padding: 24px 16px 48px;
+    background: var(--subtle-bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    transition: background 0.2s, color 0.2s;
+  }
+
+  .gh-shell {
+    max-width: 920px;
+    margin: 0 auto;
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.22);
+  }
+
+  .gh-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 18px;
+    background: var(--subtle-bg);
+    border-bottom: 1px solid var(--border);
+    font-size: 13px;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .gh-path {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    color: var(--muted);
+  }
+
+  .gh-path strong { color: var(--text); }
+
+  .theme-btn {
+    background: var(--card-bg);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 5px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .theme-btn:hover { border-color: var(--accent); }
+
+  .readme-body { padding: 20px 28px 28px; }
+  @media (max-width: 640px) { .readme-body { padding: 14px; } }
+
+  .readme-body h2 {
+    font-size: 1.45em;
+    font-weight: 600;
+    padding-bottom: 0.35em;
+    margin: 26px 0 14px;
+    border-bottom: 1px solid var(--hr);
+  }
+
+  .readme-body h3 {
+    font-size: 1.12em;
+    font-weight: 600;
+    margin: 0 0 8px;
+  }
+
+  .readme-body p { margin: 0 0 12px; }
+  .readme-body a:not(.pill) { color: var(--link); text-decoration: none; }
+  .readme-body a:not(.pill):hover { text-decoration: underline; }
+  .readme-body a.pill { color: #ffffff; text-decoration: none; transition: opacity 0.15s ease, transform 0.15s ease; }
+  .readme-body a.pill:hover { opacity: 0.9; transform: translateY(-1px); text-decoration: none; }
+
+  .banner-wrap {
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 14px;
+  }
+
+  .gif-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 105px;
+    margin: 6px 0 14px;
+    border-radius: 8px;
+    border: 1.5px dashed var(--accent);
+    background: linear-gradient(120deg, #011627 0%, #0b2540 50%, #011627 100%);
+    background-size: 200% 200%;
+    animation: shimmer 5s ease infinite;
+    color: #e2e8f0;
+    padding: 14px;
+    text-align: center;
+    font-size: 14px;
+  }
+
+  .portfolio-slot {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 155px;
+    border-radius: 10px;
+    border: 1.5px dashed #38bdf8;
+    background: linear-gradient(145deg, #011627, #0b2540);
+    color: #e2e8f0;
+    padding: 16px;
+    text-align: center;
+    font-size: 13px;
+  }
+
+  .portfolio-slot code {
+    color: #38bdf8;
+    font-size: 11px;
+    margin-top: 6px;
+    background: rgba(56, 189, 248, 0.12);
+    padding: 2px 7px;
+    border-radius: 4px;
+  }
+
+  @keyframes shimmer {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  .gif-placeholder code {
+    color: #38bdf8;
+    font-size: 12px;
+    margin-top: 6px;
+    background: rgba(56, 189, 248, 0.12);
+    padding: 2px 8px;
+    border-radius: 4px;
+  }
+
+  .typing-line {
+    text-align: center;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    color: #38bdf8;
+    font-size: 18px;
+    font-weight: 500;
+    min-height: 30px;
+    margin: 12px 0 16px;
+  }
+
+  .cursor {
+    display: inline-block;
+    width: 2px;
+    height: 1.1em;
+    background: #38bdf8;
+    vertical-align: text-bottom;
+    margin-left: 2px;
+    animation: blink 0.9s infinite;
+  }
+
+  @keyframes blink { 0%, 50% { opacity: 1; } 51%, 100% { opacity: 0; } }
+
+  .pill-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    text-transform: uppercase;
+    color: #fff;
+    text-decoration: none;
+  }
+
+  .pill.sm {
+    padding: 3px 8px;
+    font-size: 11px;
+    text-transform: none;
+    letter-spacing: 0;
+  }
+
+  .center { text-align: center; }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 14px 0 16px;
+  }
+
+  td {
+    border: 1px solid var(--border);
+    padding: 14px 16px;
+    vertical-align: top;
+  }
+
+  .info-grid td {
+    text-align: center;
+    width: 25%;
+    font-size: 14px;
+  }
+
+  .info-grid sub { color: var(--muted); font-size: 12px; }
+
+  .projects-grid td.hero {
+    background: linear-gradient(135deg, rgba(1, 22, 39, 0.55), rgba(2, 132, 199, 0.1));
+  }
+
+  body.light .projects-grid td.hero {
+    background: linear-gradient(135deg, rgba(2, 132, 199, 0.08), rgba(56, 189, 248, 0.05));
+  }
+
+  .quote {
+    text-align: center;
+    font-style: italic;
+    color: var(--muted);
+    margin: 18px 0;
+  }
+
+  .footer-note {
+    text-align: center;
+    font-size: 12px;
+    color: var(--muted);
+    padding: 10px 16px 14px;
+    border-top: 1px solid var(--border);
+    background: var(--subtle-bg);
+  }
+</style>
 </head>
 <body>
-    <!-- Floating background elements -->
-    <div class="fixed -z-10 inset-0 overflow-hidden">
-        <div class="absolute w-64 h-64 rounded-full bg-blue-50 blur-3xl opacity-40 top-1/4 -left-16 floating" style="animation-delay: 0s;"></div>
-        <div class="absolute w-72 h-72 rounded-full bg-blue-50 blur-3xl opacity-40 bottom-1/4 -right-20 floating" style="animation-delay: 2s;"></div>
+
+<div class="gh-shell">
+  <div class="gh-topbar">
+    <div class="gh-path">kirankumarwq / <strong>README.md</strong></div>
+    <button class="theme-btn" id="themeToggle" type="button">Switch to Light Mode</button>
+  </div>
+
+  <div class="readme-body">
+
+    <!-- INLINE ANIMATED HEADER SVG -->
+    <div class="banner-wrap">
+      <svg width="100%" viewBox="0 0 1200 220" fill="none" xmlns="http://www.w3.org/2000/svg" style="display:block;">
+        <defs>
+          <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#011627"/>
+            <stop offset="55%" stop-color="#03396c"/>
+            <stop offset="100%" stop-color="#0284c7"/>
+          </linearGradient>
+          <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.35"/>
+            <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.55"/>
+            <stop offset="100%" stop-color="#0284c7" stop-opacity="0.3"/>
+          </linearGradient>
+        </defs>
+        <path d="M0,0 L1200,0 L1200,155 Q900,220 600,155 T0,155 Z" fill="url(#bgGrad)">
+          <animate attributeName="d" dur="8s" repeatCount="indefinite"
+            values="M0,0 L1200,0 L1200,155 Q900,220 600,155 T0,155 Z;
+                    M0,0 L1200,0 L1200,165 Q900,120 600,170 T0,150 Z;
+                    M0,0 L1200,0 L1200,155 Q900,220 600,155 T0,155 Z" />
+        </path>
+        <path d="M0,145 Q300,200 600,150 T1200,145 L1200,175 Q900,230 600,175 T0,175 Z" fill="url(#waveGrad)">
+          <animate attributeName="d" dur="6s" repeatCount="indefinite"
+            values="M0,145 Q300,200 600,150 T1200,145 L1200,175 Q900,230 600,175 T0,175 Z;
+                    M0,155 Q300,125 600,165 T1200,155 L1200,180 Q900,140 600,185 T0,170 Z;
+                    M0,145 Q300,200 600,150 T1200,145 L1200,175 Q900,230 600,175 T0,175 Z" />
+        </path>
+        <line x1="0" y1="42" x2="1200" y2="42" stroke="#38bdf8" stroke-opacity="0.14" stroke-width="1"/>
+        <line x1="0" y1="112" x2="1200" y2="112" stroke="#38bdf8" stroke-opacity="0.12" stroke-width="1"/>
+        <circle cx="0" cy="42" r="3" fill="#38bdf8" opacity="0.85">
+          <animate attributeName="cx" from="-20" to="1220" dur="5.5s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="1200" cy="112" r="2.5" fill="#7dd3fc" opacity="0.7">
+          <animate attributeName="cx" from="1220" to="-20" dur="7s" repeatCount="indefinite"/>
+        </circle>
+        <text x="600" y="92" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="700">Kiran Kumar A</text>
+        <text x="600" y="130" text-anchor="middle" fill="#bae6fd" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="500">IT Executive  |  Network &amp; Systems Support  |  Front-End Developer</text>
+      </svg>
     </div>
 
-    <!-- Header/Navigation -->
-    <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-sm border-b border-gray-200">
-        <div class="container mx-auto px-6 py-5">
-            <div class="flex justify-between items-center">
-                <div class="flex items-center space-x-4">
-                    <div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-white font-medium text-lg shadow-md">K</div>
-                    <span class="text-xl font-bold text-primary">Kiran Kumar</span>
-                </div>
-                
-                <nav class="hidden md:flex space-x-10">
-                    <a href="#about" class="nav-link font-medium text-lg">About</a>
-                    <a href="#skills" class="nav-link font-medium text-lg">Skills</a>
-                    <a href="#projects" class="nav-link font-medium text-lg">Projects</a>
-                    <a href="#experience" class="nav-link font-medium text-lg">Journey</a>
-                    <a href="#contact" class="nav-link font-medium text-lg">Contact</a>
-                </nav>
-                
-                <button id="mobile-menu-button" class="md:hidden text-gray-700">
-                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
-                    </svg>
-                </button>
-            </div>
-            
-            <!-- Mobile Menu -->
-            <div id="mobile-menu" class="hidden md:hidden mt-4 space-y-3 pb-3">
-                <a href="#about" class="block px-5 py-3 rounded-xl text-gray-700 hover:bg-gray-100 font-medium">About</a>
-                <a href="#skills" class="block px-5 py-3 rounded-xl text-gray-700 hover:bg-gray-100 font-medium">Skills</a>
-                <a href="#projects" class="block px-5 py-3 rounded-xl text-gray-700 hover:bg-gray-100 font-medium">Projects</a>
-                <a href="#experience" class="block px-5 py-3 rounded-xl text-gray-700 hover:bg-gray-100 font-medium">Journey</a>
-                <a href="#contact" class="block px-5 py-3 rounded-xl text-gray-700 hover:bg-gray-100 font-medium">Contact</a>
-            </div>
-        </div>
-    </header>
-
-    <main>
-        <!-- Hero Section -->
-        <section class="container mx-auto px-6 py-24 md:py-36">
-            <div class="flex flex-col md:flex-row items-center justify-between gap-16">
-                <div class="md:w-1/2 animate-fade">
-                    <h1 class="text-5xl md:text-6xl font-bold mb-6 leading-tight">
-                        Hi, I'm <span class="text-primary">Kiran Kumar</span>
-                    </h1>
-                    <h2 class="text-3xl md:text-4xl font-semibold text-muted mb-8">
-                        Frontend Developer
-                    </h2>
-                    <p class="text-xl text-muted mb-10 max-w-xl">
-                        I craft exceptional digital experiences with clean, efficient code and pixel-perfect designs.
-                    </p>
-                    
-                    <div class="flex flex-wrap gap-5">
-                        <a href="#contact" class="px-8 py-4 btn-primary rounded-xl font-medium text-lg flex items-center shadow-lg hover:shadow-xl">
-                            <span>Get In Touch</span>
-                            <i class="fas fa-paper-plane ml-3"></i>
-                        </a>
-                        <a href="#projects" class="px-8 py-4 btn-outline rounded-xl font-medium text-lg flex items-center">
-                            <span>View My Work</span>
-                            <i class="fas fa-arrow-down ml-3"></i>
-                        </a>
-                    </div>
-                    
-                    <div class="flex mt-10 space-x-5">
-                        <a href="https://github.com/kirankumarwq" target="_blank" class="w-12 h-12 rounded-full bg-gray-100 flex items-center justify-center text-gray-700 hover:text-primary transition-all duration-300 shadow-sm hover:shadow-md">
-                            <i class="fab fa-github text-xl"></i>
-                        </a>
-                        <a href="https://www.linkedin.com/in/kirankumar21/" target="_blank" class="w-12 h-12 rounded-full bg-gray-100 flex items-center justify-center text-gray-700 hover:text-primary transition-all duration-300 shadow-sm hover:shadow-md">
-                            <i class="fab fa-linkedin-in text-xl"></i>
-                        </a>
-                        <a href="mailto:kirankumar21200211@gmail.com" class="w-12 h-12 rounded-full bg-gray-100 flex items-center justify-center text-gray-700 hover:text-primary transition-all duration-300 shadow-sm hover:shadow-md">
-                            <i class="fas fa-envelope text-xl"></i>
-                        </a>
-                    </div>
-                </div>
-                
-                <div class="md:w-1/2 flex justify-center animate-fade" style="animation-delay: 0.3s">
-                    <div class="relative w-80 h-80 md:w-96 md:h-96">
-                        <div class="absolute inset-0 bg-blue-100 rounded-3xl shadow-2xl transform rotate-6"></div>
-                        <div class="absolute inset-0 bg-blue-50 rounded-3xl shadow-2xl transform -rotate-6"></div>
-                        <div class="absolute inset-4 bg-white rounded-2xl shadow-xl flex items-center justify-center overflow-hidden">
-                            <div class="text-center p-8">
-                                <div class="w-32 h-32 md:w-36 md:h-36 mx-auto rounded-full bg-primary flex items-center justify-center text-white shadow-lg mb-8">
-                                    <i class="fas fa-code text-5xl"></i>
-                                </div>
-                                <h3 class="text-2xl font-bold mb-3">Kiran Kumar</h3>
-                                <p class="text-muted text-lg">Frontend Developer</p>
-                                <div class="mt-6 flex justify-center space-x-2">
-                                    <span class="w-3 h-3 rounded-full bg-primary animate-pulse"></span>
-                                    <span class="w-3 h-3 rounded-full bg-secondary animate-pulse" style="animation-delay: 0.2s"></span>
-                                    <span class="w-3 h-3 rounded-full bg-accent animate-pulse" style="animation-delay: 0.4s"></span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- About Section -->
-        <section id="about" class="bg-gray-50 scroll-mt-20 section-hidden">
-            <div class="container mx-auto px-6">
-                <div class="text-center mb-16">
-                    <h2 class="text-4xl font-bold mb-4">
-                        <span class="text-primary">About Me</span>
-                    </h2>
-                    <p class="text-xl text-muted max-w-2xl mx-auto">
-                        Get to know the person behind the code
-                    </p>
-                </div>
-                
-                <div class="grid md:grid-cols-2 gap-10">
-                    <div class="card p-10">
-                        <h3 class="text-3xl font-bold mb-8">My Story</h3>
-                        <div class="space-y-6">
-                            <p class="text-muted">
-                                I'm a passionate frontend developer with a love for creating beautiful, functional interfaces. My journey in web development began during my college years when I built my first website, and I've been hooked ever since.
-                            </p>
-                            <p class="text-muted">
-                                What excites me most about frontend development is the perfect blend of creativity and logic. I enjoy solving complex problems while ensuring the end result is visually appealing and intuitive for users.
-                            </p>
-                            <p class="text-muted">
-                                When I'm not coding, you can find me exploring new technologies, contributing to open-source projects, or enjoying a good cup of coffee while sketching UI ideas.
-                            </p>
-                        </div>
-                    </div>
-                    
-                    <div class="card p-10">
-                        <h3 class="text-3xl font-bold mb-8">My Approach</h3>
-                        <div class="space-y-8">
-                            <div class="flex items-start">
-                                <div class="w-14 h-14 rounded-xl bg-primary flex items-center justify-center text-white mr-6 flex-shrink-0 shadow-md">
-                                    <i class="fas fa-lightbulb text-2xl"></i>
-                                </div>
-                                <div>
-                                    <h4 class="text-xl font-semibold mb-2">User-Centric Design</h4>
-                                    <p class="text-muted">I prioritize creating intuitive interfaces that provide seamless user experiences.</p>
-                                </div>
-                            </div>
-                            
-                            <div class="flex items-start">
-                                <div class="w-14 h-14 rounded-xl bg-primary flex items-center justify-center text-white mr-6 flex-shrink-0 shadow-md">
-                                    <i class="fas fa-code text-2xl"></i>
-                                </div>
-                                <div>
-                                    <h4 class="text-xl font-semibold mb-2">Clean Code</h4>
-                                    <p class="text-muted">I write maintainable, efficient code following best practices and modern standards.</p>
-                                </div>
-                            </div>
-                            
-                            <div class="flex items-start">
-                                <div class="w-14 h-14 rounded-xl bg-primary flex items-center justify-center text-white mr-6 flex-shrink-0 shadow-md">
-                                    <i class="fas fa-mobile-alt text-2xl"></i>
-                                </div>
-                                <div>
-                                    <h4 class="text-xl font-semibold mb-2">Responsive Focus</h4>
-                                    <p class="text-muted">Every project is built to work flawlessly across all devices and screen sizes.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Skills Section -->
-        <section id="skills" class="scroll-mt-20 section-hidden">
-            <div class="container mx-auto px-6">
-                <div class="text-center mb-16">
-                    <h2 class="text-4xl font-bold mb-4">
-                        <span class="text-primary">My Skills</span>
-                    </h2>
-                    <p class="text-xl text-muted max-w-2xl mx-auto">
-                        Technologies I work with to bring ideas to life
-                    </p>
-                </div>
-                
-                <div class="grid md:grid-cols-2 gap-8">
-                    <div class="card p-8">
-                        <div class="w-14 h-14 rounded-xl bg-primary flex items-center justify-center text-white mb-6 shadow-lg">
-                            <i class="fas fa-laptop-code text-2xl"></i>
-                        </div>
-                        <h3 class="text-2xl font-bold mb-6">Core Frontend</h3>
-                        <div class="flex flex-wrap gap-3">
-                            <span class="skill-badge px-4 py-2 rounded-xl">HTML5</span>
-                            <span class="skill-badge px-4 py-2 rounded-xl">CSS3</span>
-                            <span class="skill-badge px-4 py-2 rounded-xl">JavaScript</span>
-                            <span class="skill-badge px-4 py-2 rounded-xl">TypeScript</span>
-                            <span class="skill-badge px-4 py-2 rounded-xl">Responsive Design</span>
-                            <span class="skill-badge px-4 py-2 rounded-xl">Accessibility</span>
-                        </div>
-                    </div>
-                    
-                    <div class="card p-8">
-                        <div class="w-14 h-14 rounded-xl bg-primary flex items-center justify-center text-white mb-6 shadow-lg">
-                            <i class="fab fa-react text-2xl"></i>
-                        </div>
-                        <h3 class="text-2xl font-bold mb-6">Frameworks & Libraries</h3>
-                        <div class="flex flex-wrap gap-3">
-                            <span class="skill-badge px-4 py-2 rounded-xl">React.js</span>
-                            <span class="skill-badge px-4 py-2 rounded-xl">Next.js</span>
-                            <span class="skill-badge px-4 py-2 rounded-xl">Redux</span>
-                            <span class="skill-badge px-4 py-2 rounded-xl">Tailwind CSS</span>
-                            <span class="skill-badge px-4 py-2 rounded-xl">SASS</span>
-                            <span class="skill-badge px-4 py-2 rounded-xl">Styled Components</span>
-                        </div>
-                    </div>
-                    
-                    <div class="card p-8">
-                        <div class="w-14 h-14 rounded-xl bg-primary flex items-center justify-center text-white mb-6 shadow-lg">
-                            <i class="fas fa-tools text-2xl"></i>
-                        </div>
-                        <h3 class="text-2xl font-bold mb-6">Tools & Testing</h3>
-                        <div class="flex flex-wrap gap-3">
-                            <span class="skill-badge px-4 py-2 rounded-xl">Git</span>
-                            <span class="skill-badge px-4 py-2 rounded-xl">GitHub</span>
-                            <span class="skill-badge px-4 py-2 rounded-xl">VS Code</span>
-                            <span class="skill-badge px-4 py-2 rounded-xl">Figma</span>
-                            <span class="skill-badge px-4 py-2 rounded-xl">Jest</span>
-                            <span class="skill-badge px-4 py-2 rounded-xl">React Testing Library</span>
-                        </div>
-                    </div>
-                    
-                    <div class="card p-8">
-                        <div class="w-14 h-14 rounded-xl bg-primary flex items-center justify-center text-white mb-6 shadow-lg">
-                            <i class="fas fa-rocket text-2xl"></i>
-                        </div>
-                        <h3 class="text-2xl font-bold mb-6">Performance & Optimization</h3>
-                        <div class="flex flex-wrap gap-3">
-                            <span class="skill-badge px-4 py-2 rounded-xl">Webpack</span>
-                            <span class="skill-badge px-4 py-2 rounded-xl">Vite</span>
-                            <span class="skill-badge px-4 py-2 rounded-xl">Lighthouse</span>
-                            <span class="skill-badge px-4 py-2 rounded-xl">Chrome DevTools</span>
-                            <span class="skill-badge px-4 py-2 rounded-xl">Bundle Optimization</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Projects Section -->
-        <section id="projects" class="bg-gray-50 scroll-mt-20 section-hidden">
-            <div class="container mx-auto px-6">
-                <div class="text-center mb-16">
-                    <h2 class="text-4xl font-bold mb-4">
-                        <span class="text-primary">Featured Projects</span>
-                    </h2>
-                    <p class="text-xl text-muted max-w-2xl mx-auto">
-                        A selection of my recent work
-                    </p>
-                </div>
-                
-                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    <!-- Project 1 -->
-                    <div class="card overflow-hidden h-full flex flex-col project-card">
-                        <div class="h-60 bg-blue-500 flex items-center justify-center relative overflow-hidden">
-                            <div class="project-overlay"></div>
-                            <i class="fas fa-utensils text-white text-6xl z-10"></i>
-                            <div class="absolute bottom-0 left-0 right-0 p-3 sm:p-6 z-10 bg-black/50 sm:bg-transparent backdrop-blur-sm sm:backdrop-blur-none rounded-b-xl sm:rounded-none">
-                                <h3 class="text-lg sm:text-2xl font-bold text-white">Little Lemon Restaurant</h3>
-                                <p class="text-gray-200 mt-1 text-sm sm:text-base">Modern restaurant website</p>
-                            </div>
-                        </div>
-                        <div class="p-8 flex-grow">
-                            <p class="text-muted mb-6">
-                                A complete restaurant website with online reservations, menu display, and responsive design built with React and Supabase.
-                            </p>
-                            <div class="flex flex-wrap gap-2 mb-6">
-                                <span class="px-3 py-1 bg-blue-100 text-blue-600 rounded-lg text-sm">React</span>
-                                <span class="px-3 py-1 bg-blue-100 text-blue-600 rounded-lg text-sm">Supabase</span>
-                                <span class="px-3 py-1 bg-gray-100 text-gray-600 rounded-lg text-sm">Responsive</span>
-                            </div>
-                        </div>
-                        <div class="px-8 pb-8 flex flex-col sm:flex-row gap-3 sm:gap-0 sm:justify-between sm:items-center">
-                            <a href="https://kirankumarwq.github.io/Little_Lemon_website/" target="_blank" class="inline-flex items-center text-primary font-medium hover:text-primary-dark transition-colors text-lg w-full sm:w-auto justify-center mb-2 sm:mb-0">
-                                View Project <i class="fas fa-external-link-alt ml-3"></i>
-                            </a>
-                            <a href="https://github.com/kirankumarwq/Little_Lemon_website" target="_blank" class="inline-flex items-center text-primary font-medium hover:text-primary-dark transition-colors text-lg w-full sm:w-auto justify-center">
-                                Case Study <i class="fas fa-book-open ml-2"></i>
-                            </a>
-                        </div>
-                    </div>
-                    
-                    <!-- Project 2 -->
-                    <div class="card overflow-hidden h-full flex flex-col project-card">
-                        <div class="h-60 bg-green-500 flex items-center justify-center relative overflow-hidden">
-                            <div class="project-overlay"></div>
-                            <i class="fas fa-store text-white text-6xl z-10"></i>
-                            <div class="absolute bottom-0 left-0 right-0 p-3 sm:p-6 z-10 bg-black/50 sm:bg-transparent backdrop-blur-sm sm:backdrop-blur-none rounded-b-xl sm:rounded-none">
-                                <h3 class="text-lg sm:text-2xl font-bold text-white">E-commerce Dashboard</h3>
-                                <p class="text-gray-200 mt-1 text-sm sm:text-base">Product management system</p>
-                            </div>
-                        </div>
-                        <div class="p-8 flex-grow">
-                            <p class="text-muted mb-6">
-                                Interactive dashboard for managing products, orders, and customer data with real-time analytics.
-                            </p>
-                            <div class="flex flex-wrap gap-2 mb-6">
-                                <span class="px-3 py-1 bg-blue-100 text-blue-600 rounded-lg text-sm">React</span>
-                                <span class="px-3 py-1 bg-green-100 text-green-600 rounded-lg text-sm">Chart.js</span>
-                                <span class="px-3 py-1 bg-gray-100 text-gray-600 rounded-lg text-sm">Responsive</span>
-                            </div>
-                        </div>
-                        <div class="px-8 pb-8 flex flex-col sm:flex-row gap-3 sm:gap-0 sm:justify-between sm:items-center">
-                            <a href="https://kirankumarwq.github.io/Ecommerce_website-/" target="_blank" class="inline-flex items-center text-primary font-medium hover:text-primary-dark transition-colors text-lg w-full sm:w-auto justify-center mb-2 sm:mb-0">
-                                View Project <i class="fas fa-external-link-alt ml-3"></i>
-                            </a>
-                            <a href="https://github.com/kirankumarwq/Ecommerce_website-" class="inline-flex items-center text-primary font-medium hover:text-primary-dark transition-colors text-lg">
-                                Case Study <i class="fas fa-book-open ml-3"></i>
-                            </a>
-                        </div>
-                    </div>
-                    
-                    <!-- Project 3 -->
-                    <div class="card overflow-hidden h-full flex flex-col project-card">
-                        <div class="flex flex-col items-center justify-center bg-gradient-to-b from-indigo-400 to-indigo-900 p-6 sm:p-8 rounded-t-2xl">
-                            <i class="fas fa-tasks text-white text-4xl sm:text-6xl mb-4"></i>
-                            <h3 class="text-xl sm:text-2xl font-bold text-white text-center">On-Time Task Manager</h3>
-                            <p class="text-gray-200 mt-1 text-sm sm:text-base text-center">Modern task management app</p>
-                        </div>
-                        <div class="p-6 sm:p-8 flex-grow flex flex-col">
-                            <p class="text-muted mb-6 text-base sm:text-lg">
-                                A sleek and intuitive task manager to organize your daily activities, track progress, and boost productivity. Built with a focus on usability and clean design.
-                            </p>
-                            <div class="flex flex-wrap gap-2 mb-6">
-                                <span class="px-3 py-1 bg-blue-100 text-blue-600 rounded-lg text-sm">HTML5</span>
-                                <span class="px-3 py-1 bg-green-100 text-green-600 rounded-lg text-sm">CSS3</span>
-                                <span class="px-3 py-1 bg-yellow-100 text-yellow-600 rounded-lg text-sm">JavaScript</span>
-                            </div>
-                            <div class="px-8 pb-8 flex flex-col sm:flex-row gap-3 sm:gap-0 sm:justify-between sm:items-center">
-                                <a href="https://kirankumarwq.github.io/On-Time/" target="_blank" class="inline-flex items-center text-primary font-medium hover:text-primary-dark transition-colors text-lg w-full sm:w-auto justify-center mb-2 sm:mb-0">
-                                    View Project <i class="fas fa-external-link-alt ml-3"></i>
-                                </a>
-                                <a href="https://github.com/kirankumarwq/On-Time" target="_blank" class="inline-flex items-center text-primary font-medium hover:text-primary-dark transition-colors text-lg w-full sm:w-auto justify-center">
-                                    Case Study <i class="fas fa-book-open ml-2"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="mt-16 text-center">
-                    <a href="#" class="px-8 py-4 btn-primary rounded-xl font-medium text-lg inline-flex items-center shadow-lg hover:shadow-xl">
-                        <span>View All Projects</span>
-                        <i class="fas fa-arrow-right ml-3"></i>
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Experience Section -->
-        <section id="experience" class="scroll-mt-20 section-hidden">
-            <div class="container mx-auto px-6">
-                <div class="text-center mb-16">
-                    <h2 class="text-4xl font-bold mb-4">
-                        <span class="text-primary">My Journey</span>
-                    </h2>
-                    <p class="text-xl text-muted max-w-2xl mx-auto">
-                        Education, certifications, and achievements
-                    </p>
-                </div>
-                
-                <div class="max-w-4xl mx-auto">
-                    <!-- Timeline -->
-                    <div class="space-y-10">
-                        <!-- Education -->
-                        <div class="card p-8 flex flex-col items-center text-center">
-                            <div class="w-14 h-14 rounded-xl bg-primary flex items-center justify-center text-white mb-6 shadow-lg mx-auto">
-                                <i class="fas fa-graduation-cap text-2xl"></i>
-                            </div>
-                            <h3 class="text-2xl font-bold mb-2">Bachelor of Computer Applications</h3>
-                            <p class="text-muted mb-4">Seshadripuram First Grade College, Yelahanka</p>
-                            <div class="ml-0 sm:ml-20 pl-0 sm:pl-6 sm:border-l-2 border-gray-200">
-                                <p class="text-xs sm:text-sm text-muted mb-2 sm:mb-4">2020 – 2023</p>
-                                <p class="text-sm sm:text-base text-muted text-left">
-                                    Completed my BCA degree with focus on software development, web technologies, and database management. Key coursework included Web Development, Data Structures, Database Systems, and Software Engineering.
-                                </p>
-                            </div>
-                        </div>
-                        
-                        <!-- Certification -->
-                        <div class="card p-8 flex flex-col items-center text-center">
-                            <div class="w-14 h-14 rounded-xl bg-primary flex items-center justify-center text-white mb-6 shadow-lg mx-auto">
-                                <i class="fas fa-certificate text-2xl"></i>
-                            </div>
-                            <h3 class="text-2xl font-bold mb-2">Meta Front-End Developer</h3>
-                            <p class="text-muted mb-4">Coursera Certification</p>
-                            <div class="ml-0 sm:ml-20 pl-0 sm:pl-6 sm:border-l-2 border-gray-200">
-                                <p class="text-xs sm:text-sm text-muted mb-2 sm:mb-4">Completion: January 2025</p>
-                                <p class="text-sm sm:text-base text-muted mb-4 text-left">
-                                    Comprehensive certification covering HTML, CSS, JavaScript, React, UI/UX principles, and front-end development best practices. This program includes hands-on projects to build real-world applications.
-                                </p>
-                                <div class="flex flex-wrap gap-2 justify-center">
-                                    <span class="px-3 py-1 bg-blue-100 text-blue-600 rounded-lg text-sm">HTML/CSS</span>
-                                    <span class="px-3 py-1 bg-green-100 text-green-600 rounded-lg text-sm">JavaScript</span>
-                                    <span class="px-3 py-1 bg-purple-100 text-purple-600 rounded-lg text-sm">React</span>
-                                    <span class="px-3 py-1 bg-yellow-100 text-yellow-600 rounded-lg text-sm">UI/UX</span>
-                                </div>
-                            </div>
-                            <div class="flex justify-end mt-6 w-full">
-                                <button id="view-certificates-btn" class="inline-flex items-center text-primary font-medium hover:text-primary-dark transition-colors text-lg px-5 py-2 rounded-xl shadow-md border border-primary bg-white mx-auto">
-                                    <i class="fas fa-certificate mr-2"></i> View Certificates
-                                </button>
-                            </div>
-                        </div>
-                        
-                        <!-- Achievements -->
-                        <div class="card p-8">
-                            <div class="flex items-center mb-6">
-                                <div class="w-14 h-14 rounded-xl bg-primary flex items-center justify-center text-white mr-6 shadow-lg">
-                                    <i class="fas fa-trophy text-2xl"></i>
-                                </div>
-                                <div>
-                                    <h3 class="text-2xl font-bold">Achievements</h3>
-                                    <p class="text-muted">Recognitions and awards</p>
-                                </div>
-                            </div>
-                            <div class="ml-0 sm:ml-20 pl-0 sm:pl-6 sm:border-l-2 border-gray-200">
-                                <ul class="space-y-4 sm:space-y-5">
-                                    <li class="flex items-start">
-                                        <div class="w-8 h-8 rounded-full bg-blue-100 flex items-center justify-center text-primary mr-4 mt-1 flex-shrink-0">
-                                            <i class="fas fa-check"></i>
-                                        </div>
-                                        <div>
-                                            <h4 class="font-semibold">Best NSS Volunteer (2022)</h4>
-                                            <p class="text-muted">Recognized for outstanding service and leadership in the National Service Scheme program.</p>
-                                        </div>
-                                    </li>
-                                    <li class="flex items-start">
-                                        <div class="w-8 h-8 rounded-full bg-blue-100 flex items-center justify-center text-primary mr-4 mt-1 flex-shrink-0">
-                                            <i class="fas fa-check"></i>
-                                        </div>
-                                        <div>
-                                            <h4 class="font-semibold">Best RRC Volunteer (2020–2023)</h4>
-                                            <p class="text-muted">Awarded for consistent dedication and contributions to the Red Ribbon Club initiatives.</p>
-                                        </div>
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact Section -->
-        <section id="contact" class="bg-gray-50 scroll-mt-20 section-hidden">
-            <div class="container mx-auto px-6">
-                <div class="text-center mb-16">
-                    <h2 class="text-4xl font-bold mb-4">
-                        <span class="text-primary">Get In Touch</span>
-                    </h2>
-                    <p class="text-xl text-muted max-w-2xl mx-auto">
-                        Let's build something amazing together
-                    </p>
-                </div>
-                
-                <div class="grid md:grid-cols-2 gap-10 max-w-6xl mx-auto">
-                    <div class="card p-10">
-                        <h3 class="text-3xl font-bold mb-8">Contact Information</h3>
-                        
-                        <div class="space-y-4">
-                            <div class="relative group">
-                                <a href="mailto:kirankumar21200211@gmail.com" class="flex flex-col sm:flex-row items-center p-3 rounded-lg hover:bg-blue-50 transition w-full" aria-label="Email">
-                                    <div class="w-10 h-10 bg-primary text-white flex items-center justify-center rounded-full mb-2 sm:mb-0 sm:mr-4">
-                                        <i class="fas fa-envelope text-xl"></i>
-                                    </div>
-                                    <div class="text-center sm:text-left break-all w-full">
-                                        <div class="font-semibold">Email</div>
-                                        <div class="text-muted text-sm">kirankumar21200211@gmail.com</div>
-                                    </div>
-                                </a>
-                                <button onclick="navigator.clipboard.writeText('kirankumar21200211@gmail.com')" class="absolute top-2 right-2 sm:static sm:ml-2 text-primary hover:text-primary-dark" aria-label="Copy email"><i class="fas fa-copy"></i></button>
-                            </div>
-                            <div class="relative group">
-                                <a href="tel:+916362309060" class="flex flex-col sm:flex-row items-center p-3 rounded-lg hover:bg-blue-50 transition w-full" aria-label="Phone">
-                                    <div class="w-10 h-10 bg-primary text-white flex items-center justify-center rounded-full mb-2 sm:mb-0 sm:mr-4">
-                                        <i class="fas fa-phone-alt text-xl"></i>
-                                    </div>
-                                    <div class="text-center sm:text-left break-all w-full">
-                                        <div class="font-semibold">Phone</div>
-                                        <div class="text-muted text-sm">+91 6362309060</div>
-                                    </div>
-                                </a>
-                                <button onclick="navigator.clipboard.writeText('+916362309060')" class="absolute top-2 right-2 sm:static sm:ml-2 text-primary hover:text-primary-dark" aria-label="Copy phone"><i class="fas fa-copy"></i></button>
-                            </div>
-                            <a href="https://github.com/kirankumarwq" target="_blank" rel="noopener noreferrer" class="flex flex-col sm:flex-row items-center p-3 rounded-lg hover:bg-blue-50 transition w-full" aria-label="GitHub">
-                                <div class="w-10 h-10 bg-primary text-white flex items-center justify-center rounded-full mb-2 sm:mb-0 sm:mr-4">
-                                    <i class="fab fa-github text-xl"></i>
-                                </div>
-                                <div class="text-center sm:text-left break-all w-full">
-                                    <div class="font-semibold">GitHub</div>
-                                    <div class="text-muted text-sm">github.com/kirankumarwq</div>
-                                </div>
-                            </a>
-                            <a href="https://www.linkedin.com/in/kirankumar21/" target="_blank" rel="noopener noreferrer" class="flex flex-col sm:flex-row items-center p-3 rounded-lg hover:bg-blue-50 transition w-full" aria-label="LinkedIn">
-                                <div class="w-10 h-10 bg-primary text-white flex items-center justify-center rounded-full mb-2 sm:mb-0 sm:mr-4">
-                                    <i class="fab fa-linkedin-in text-xl"></i>
-                                </div>
-                                <div class="text-center sm:text-left break-all w-full">
-                                    <div class="font-semibold">LinkedIn</div>
-                                    <div class="text-muted text-sm">linkedin.com/in/kirankumar21</div>
-                                </div>
-                            </a>
-                        </div>
-                        
-                        <div class="mt-12">
-                            <h4 class="text-xl font-semibold mb-4">Currently Available For</h4>
-                            <div class="flex flex-wrap gap-3">
-                                <span class="px-4 py-2 bg-blue-100 text-blue-600 rounded-xl text-lg">Freelance Projects</span>
-                                <span class="px-4 py-2 bg-blue-100 text-blue-600 rounded-xl text-lg">Full-time Roles</span>
-                                <span class="px-4 py-2 bg-blue-100 text-blue-600 rounded-xl text-lg">Collaborations</span>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="card p-10">
-                        <h3 class="text-3xl font-bold mb-8">Send Me a Message</h3>
-                        
-                        <form class="space-y-6" id="contact-form">
-                            <div>
-                                <label for="name" class="block text-lg font-medium text-muted mb-3">Name</label>
-                                <input type="text" id="name" name="name" class="w-full px-5 py-4 rounded-xl bg-white border border-gray-200 focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all duration-300" required>
-                            </div>
-                            
-                            <div>
-                                <label for="email" class="block text-lg font-medium text-muted mb-3">Email</label>
-                                <input type="email" id="email" name="email" class="w-full px-5 py-4 rounded-xl bg-white border border-gray-200 focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all duration-300" required>
-                            </div>
-                            
-                            <div>
-                                <label for="message" class="block text-lg font-medium text-muted mb-3">Message</label>
-                                <textarea id="message" name="message" rows="6" class="w-full px-5 py-4 rounded-xl bg-white border border-gray-200 focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all duration-300" required></textarea>
-                            </div>
-                            
-                            <button
-                                type="submit"
-                                id="send-message-btn"
-                                class="w-full px-8 py-4 btn-primary rounded-xl font-medium text-lg mt-4 shadow-lg hover:shadow-xl transition-all duration-300 flex items-center justify-center disabled:opacity-60 disabled:cursor-not-allowed"
-                                aria-live="polite"
-                            >
-                                <span id="send-message-text">Send Message</span>
-                                <span id="send-message-spinner" class="ml-3 hidden">
-                                    <i class="fas fa-spinner fa-spin"></i>
-                                </span>
-                                <span id="send-message-success" class="ml-3 hidden">
-                                    <i class="fas fa-check-circle text-green-400"></i> Sent!
-                                </span>
-                                <i class="fas fa-paper-plane ml-3"></i>
-                            </button>
-                        </form>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="bg-white border-t border-gray-200 py-12">
-        <div class="container mx-auto px-6">
-            <div class="flex flex-col md:flex-row justify-between items-center">
-                <div class="mb-6 md:mb-0">
-                    <div class="flex items-center space-x-3">
-                        <div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-white font-medium text-lg shadow-md">K</div>
-                        <span class="text-xl font-bold text-primary">Kiran Kumar</span>
-                    </div>
-                    <p class="text-muted text-lg mt-2">Crafting digital experiences with code and creativity</p>
-                </div>
-                
-                <div class="flex space-x-5">
-                    <a href="https://github.com/kirankumarwq" target="_blank" class="w-12 h-12 rounded-full bg-gray-100 flex items-center justify-center text-gray-700 hover:text-primary transition-all duration-300 shadow-sm hover:shadow-md">
-                        <i class="fab fa-github text-xl"></i>
-                    </a>
-                    <a href="https://www.linkedin.com/in/kirankumar21/" target="_blank" class="w-12 h-12 rounded-full bg-gray-100 flex items-center justify-center text-gray-700 hover:text-primary transition-all duration-300 shadow-sm hover:shadow-md">
-                        <i class="fab fa-linkedin-in text-xl"></i>
-                    </a>
-                    <a href="mailto:kirankumar21200211@gmail.com" class="w-12 h-12 rounded-full bg-gray-100 flex items-center justify-center text-gray-700 hover:text-primary transition-all duration-300 shadow-sm hover:shadow-md">
-                        <i class="fas fa-envelope text-xl"></i>
-                    </a>
-                </div>
-            </div>
-            
-            <div class="mt-12 pt-8 border-t border-gray-200 text-center text-muted text-lg">
-                <p>&copy; <span id="current-year"></span> Kiran Kumar. All rights reserved.</p>
-                <p class="mt-3">Built with <i class="fas fa-heart text-red-500 mx-1.5"></i> and modern web technologies</p>
-            </div>
-        </div>
-    </footer>
-
-    <!-- Notification Toast -->
-    <div id="notification-toast" class="fixed top-8 right-8 z-50 bg-primary text-white px-4 py-2 rounded-xl shadow-lg flex items-center space-x-2 text-base font-medium opacity-0 pointer-events-none transition-opacity duration-300 min-w-[180px] max-w-xs">
-        <i class="fas fa-check-circle text-lg"></i>
-        <span>Message sent successfully!</span>
+    <div class="gif-placeholder">
+      <strong>Your custom banner GIF renders here on GitHub</strong>
+      <code>github profile/Brain script.gif</code>
     </div>
 
-    <div id="certificates-modal" class="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-40 backdrop-blur-sm hidden">
-        <div class="bg-white rounded-2xl shadow-2xl w-full max-w-3xl mx-4 sm:mx-8 p-4 sm:p-8 relative animate-fade max-h-[90vh] overflow-y-auto">
-            <button id="close-certificates-modal" class="absolute top-2 right-2 sm:top-4 sm:right-4 text-gray-400 hover:text-primary text-2xl font-bold">&times;</button>
-            <h2 class="text-2xl sm:text-3xl font-bold text-primary mb-4 sm:mb-8 text-center">Meta Front-End Developer Certificates</h2>
-            <div class="mb-6 sm:mb-8 flex flex-col items-center">
-                <img src="https://raw.githubusercontent.com/kirankumarwq/kirankumarwq/main/certificates/MetaFrontEndDeveloper.jpeg" alt="Meta Front End Developer" class="rounded-xl shadow-lg w-40 sm:w-64 h-auto cursor-pointer hover:scale-105 transition-transform duration-300" id="main-certificate-img">
-                <div class="mt-2 sm:mt-4 flex flex-col items-center">
-                    <span class="text-lg sm:text-xl font-semibold mb-1 sm:mb-2">Meta Front End Developer</span>
-                    <a href="https://coursera.org/share/7794b49292baee25daa431ad28551a47" target="_blank" class="px-4 sm:px-5 py-2 bg-primary text-white rounded-lg font-medium flex items-center hover:bg-primary-dark transition-all duration-300 text-sm sm:text-base">
-                        <i class="fas fa-external-link-alt mr-2"></i> Preview
-                    </a>
-                </div>
-            </div>
-            <div>
-                <h3 class="text-xl sm:text-2xl font-bold mb-2 sm:mb-4 text-center">Other Certificates</h3>
-                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 sm:gap-6" id="other-certificates-grid">
-                    <div class="flex flex-col items-center">
-                        <img src="https://raw.githubusercontent.com/kirankumarwq/kirankumarwq/main/certificates/HTMLCSSS.jpeg" alt="HTML And CSS" class="rounded-lg shadow w-24 sm:w-32 h-auto cursor-pointer hover:scale-105 transition-transform duration-300 cert-thumb">
-                        <span class="mt-1 sm:mt-2 font-medium text-sm sm:text-base">HTML And CSS</span>
-                        <a href="https://coursera.org/share/ea4812d49dbb03a180909b066302b459" target="_blank" class="mt-1 text-primary hover:underline text-xs sm:text-sm">Preview</a>
-                    </div>
-                    <div class="flex flex-col items-center">
-                        <img src="https://raw.githubusercontent.com/kirankumarwq/kirankumarwq/main/certificates/JavaScript.jpeg" alt="JavaScript" class="rounded-lg shadow w-24 sm:w-32 h-auto cursor-pointer hover:scale-105 transition-transform duration-300 cert-thumb">
-                        <span class="mt-1 sm:mt-2 font-medium text-sm sm:text-base">JavaScript</span>
-                        <a href="https://coursera.org/share/77a869b3d82fb76c4dbd5a44430cc426" target="_blank" class="mt-1 text-primary hover:underline text-xs sm:text-sm">Preview</a>
-                    </div>
-                    <div class="flex flex-col items-center">
-                        <img src="https://raw.githubusercontent.com/kirankumarwq/kirankumarwq/main/certificates/AdvanceReact.jpeg" alt="React" class="rounded-lg shadow w-24 sm:w-32 h-auto cursor-pointer hover:scale-105 transition-transform duration-300 cert-thumb">
-                        <span class="mt-1 sm:mt-2 font-medium text-sm sm:text-base">React</span>
-                        <a href="https://coursera.org/share/3652845a267e07dc923343e128069c46" target="_blank" class="mt-1 text-primary hover:underline text-xs sm:text-sm">Preview</a>
-                    </div>
-                    <div class="flex flex-col items-center">
-                        <img src="https://raw.githubusercontent.com/kirankumarwq/kirankumarwq/main/certificates/GitGithub.jpeg" alt="Version Control (Git -Github)" class="rounded-lg shadow w-24 sm:w-32 h-auto cursor-pointer hover:scale-105 transition-transform duration-300 cert-thumb">
-                        <span class="mt-1 sm:mt-2 font-medium text-sm sm:text-base">Git -Github </span>
-                        <a href="https://coursera.org/share/35b9009d834865256b79a1cb09968e08" target="_blank" class="mt-1 text-primary hover:underline text-xs sm:text-sm">Preview</a>
-                    </div>
-                    <div class="flex flex-col items-center">
-                        <img src="https://raw.githubusercontent.com/kirankumarwq/kirankumarwq/main/certificates/PrincipleUIUX.jpeg" alt="Ui/UX(figma)" class="rounded-lg shadow w-24 sm:w-32 h-auto cursor-pointer hover:scale-105 transition-transform duration-300 cert-thumb">
-                        <span class="mt-1 sm:mt-2 font-medium text-sm sm:text-base">Ui/UX(figma)</span>
-                        <a href="https://coursera.org/share/d55fa341736b6cce7de0a5b7d8bacbbb" target="_blank" class="mt-1 text-primary hover:underline text-xs sm:text-sm">Preview</a>
-                    </div>
-                    <div class="flex flex-col items-center">
-                        <img src="https://raw.githubusercontent.com/kirankumarwq/kirankumarwq/main/certificates/CapstoneProject.jpeg" alt="front end developer capstone Project" class="rounded-lg shadow w-24 sm:w-32 h-auto cursor-pointer hover:scale-105 transition-transform duration-300 cert-thumb">
-                        <span class="mt-1 sm:mt-2 font-medium text-sm sm:text-base">Capstone Project</span>
-                        <a href="https://coursera.org/share/0b646c355dbee19d5727236545057c9d" target="_blank" class="mt-1 text-primary hover:underline text-xs sm:text-sm">Preview</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <!-- Lightbox for enlarged certificate -->
-        <div id="lightbox" class="fixed inset-0 z-60 flex items-center justify-center bg-black bg-opacity-70 backdrop-blur-sm hidden">
-            <img id="lightbox-img" src="" alt="Certificate" class="max-h-[80vh] max-w-[90vw] rounded-2xl shadow-2xl">
-        </div>
+    <div class="typing-line"><span id="typed"></span><span class="cursor"></span></div>
+
+    <div class="pill-row">
+      <a class="pill" style="background:#011627;border:1px solid #38bdf8;color:#38bdf8;" href="https://kirankumarwq.github.io/kirankumarwq/" target="_blank">Portfolio</a>
+      <a class="pill" style="background:#0A66C2;" href="https://linkedin.com/in/KiranKumar21" target="_blank">LinkedIn</a>
+      <a class="pill" style="background:#111827;border:1px solid #374151;" href="https://medium.com/@Kiran-Kumar" target="_blank">Medium • Brain Script</a>
+      <a class="pill" style="background:#EA4335;" href="mailto:kirankumar21200211@gmail.com">Email Me</a>
     </div>
 
-    <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
-    <script>
-        // Mobile menu toggle
-        const mobileMenuButton = document.getElementById('mobile-menu-button');
-        const mobileMenu = document.getElementById('mobile-menu');
-        
-        mobileMenuButton.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
-        });
-        
-        // Update year in footer
-        document.getElementById('current-year').textContent = new Date().getFullYear();
-        
-        // Smooth scrolling for anchor links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                
-                const targetId = this.getAttribute('href');
-                const targetElement = document.querySelector(targetId);
-                
-                if (targetElement) {
-                    window.scrollTo({
-                        top: targetElement.offsetTop - 100,
-                        behavior: 'smooth'
-                    });
-                    
-                    // Close mobile menu if open
-                    if (!mobileMenu.classList.contains('hidden')) {
-                        mobileMenu.classList.add('hidden');
-                    }
-                }
-            });
-        });
-        
-        // Section reveal animation
-        const sections = document.querySelectorAll('.section-hidden');
-        
-        const sectionObserver = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('section-show');
-                }
-            });
-        }, {
-            threshold: 0.1
-        });
-        
-        sections.forEach(section => {
-            sectionObserver.observe(section);
-        });
+    <div class="pill-row">
+      <span class="pill sm" style="background:#0369a1;">Profile Views • Live on GitHub</span>
+      <span class="pill sm" style="background:#38bdf8;color:#011627;">Followers • Live on GitHub</span>
+    </div>
 
-        (function(){
-            emailjs.init("nFpn6fThiguYp5Kwz");
-        })();
+    <h2>🌟 About Me</h2>
+    <table>
+      <tr>
+        <td width="64%" style="vertical-align:middle;">
+          <p>I'm <strong>Kiran Kumar A</strong>, an <strong>IT Executive at Varun Motors Pvt Ltd</strong> (since September 2026) with a strong foundation in <strong>front-end web development</strong>. I manage multi-branch Windows 10/11 workstations, enterprise firewalls, and Site-to-Site/SSL VPN connectivity while building custom monitoring and automation tools to keep operations reliable.</p>
+          <p style="margin-bottom:0;">Alongside hands-on IT infrastructure and remote support, I'm expanding my <strong>PowerShell scripting, Python, and GitHub</strong> workflows—creating practical solutions like <strong>NetPulse NOC Pro</strong> while continuing to design clean, responsive web interfaces.</p>
+        </td>
+        <td width="36%" style="text-align:center;vertical-align:middle;">
+          <div class="portfolio-slot">
+            <strong>Portfolio Image Slot</strong>
+            <span style="font-size:12px;color:#94a3b8;margin-top:4px;">Your photo or portfolio preview goes here</span>
+            <code>portfolio-image.png</code>
+          </div>
+          <div style="margin-top:8px;font-size:12px;">
+            <a href="https://kirankumarwq.github.io/kirankumarwq/" target="_blank">Explore My Portfolio →</a>
+          </div>
+        </td>
+      </tr>
+    </table>
 
-        document.getElementById('contact-form').addEventListener('submit', function(event) {
-            event.preventDefault();
-            var form = this;
-            var btn = document.getElementById('send-message-btn');
-            var text = document.getElementById('send-message-text');
-            var spinner = document.getElementById('send-message-spinner');
-            var success = document.getElementById('send-message-success');
-            btn.disabled = true;
-            spinner.classList.remove('hidden');
-            text.textContent = 'Sending...';
-            success.classList.add('hidden');
-            emailjs.sendForm('service_9lcse5k', 'template_gajm6p9', form)
-                .then(function() {
-                    // Send auto-reply to the sender only if not the site owner's email
-                    var senderEmail = form.email.value;
-                    if (senderEmail !== "kirankumar21200211@gmail.com") {
-                        emailjs.send('service_9lcse5k', 'template_85xexy8', {
-                            to_email: senderEmail,
-                            from_name: form.name.value
-                        });
-                    }
-                    // Show themed notification
-                    var toast = document.getElementById('notification-toast');
-                    toast.classList.remove('opacity-0', 'pointer-events-none');
-                    toast.classList.add('opacity-100');
-                    setTimeout(function() {
-                        toast.classList.add('opacity-0', 'pointer-events-none');
-                        toast.classList.remove('opacity-100');
-                    }, 5000);
-                    document.getElementById('contact-form').reset();
-                    spinner.classList.add('hidden');
-                    text.textContent = 'Send Message';
-                    success.classList.remove('hidden');
-                    setTimeout(function() {
-                        success.classList.add('hidden');
-                        btn.disabled = false;
-                    }, 2000);
-                }, function(error) {
-                    alert('Failed to send message. Please try again.');
-                    spinner.classList.add('hidden');
-                    text.textContent = 'Send Message';
-                    btn.disabled = false;
-                });
-        });
+    <table class="info-grid">
+      <tr>
+        <td>💼<br/><b>Current Role</b><br/>IT Executive<br/><sub>Varun Motors Pvt Ltd</sub></td>
+        <td>🌐<br/><b>Focus Areas</b><br/>Networking, VPNs<br/><sub>&amp; Web UI</sub></td>
+        <td>📍<br/><b>Location</b><br/>India<br/><sub>Open to Connect</sub></td>
+        <td>✍️<br/><b>Writing</b><br/><a href="https://medium.com/@Kiran-Kumar" target="_blank">Brain Script</a><br/><sub>on Medium</sub></td>
+      </tr>
+    </table>
 
-        // Modal open/close logic
-        document.getElementById('view-certificates-btn').addEventListener('click', function() {
-            document.getElementById('certificates-modal').classList.remove('hidden');
-        });
-        document.getElementById('close-certificates-modal').addEventListener('click', function() {
-            document.getElementById('certificates-modal').classList.add('hidden');
-        });
-        window.addEventListener('click', function(e) {
-            const modal = document.getElementById('certificates-modal');
-            if (e.target === modal) {
-                modal.classList.add('hidden');
-            }
-        });
-        // Lightbox logic for main certificate
-        document.getElementById('main-certificate-img').addEventListener('click', function() {
-            const lightbox = document.getElementById('lightbox');
-            const lightboxImg = document.getElementById('lightbox-img');
-            lightboxImg.src = this.src;
-            lightbox.classList.remove('hidden');
-        });
-        // Lightbox close
-        document.getElementById('lightbox').addEventListener('click', function() {
-            this.classList.add('hidden');
-            document.getElementById('lightbox-img').src = '';
-        });
-        // Add JS to enable lightbox for all .cert-thumb images
-        document.querySelectorAll('.cert-thumb').forEach(function(img) {
-            img.addEventListener('click', function() {
-                const lightbox = document.getElementById('lightbox');
-                const lightboxImg = document.getElementById('lightbox-img');
-                lightboxImg.src = this.src;
-                lightbox.classList.remove('hidden');
-            });
-        });
-    </script>
+    <h2>🖥️ Live Network &amp; Stack Console</h2>
+    <div class="banner-wrap">
+      <svg width="100%" viewBox="0 0 920 305" fill="none" xmlns="http://www.w3.org/2000/svg" style="display:block;">
+        <defs>
+          <linearGradient id="nocBg" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#011627"/>
+            <stop offset="100%" stop-color="#07223a"/>
+          </linearGradient>
+          <linearGradient id="pulseLine" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#0284c7" stop-opacity="0"/>
+            <stop offset="50%" stop-color="#38bdf8" stop-opacity="1"/>
+            <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+          </linearGradient>
+          <clipPath id="termClip">
+            <rect x="0" y="0" width="920" height="305" rx="12"/>
+          </clipPath>
+        </defs>
+        <g clip-path="url(#termClip)">
+          <rect width="920" height="305" fill="url(#nocBg)" stroke="#1e3a5f" stroke-width="2" rx="12"/>
+          <rect width="920" height="38" fill="#0b1f33"/>
+          <line x1="0" y1="38" x2="920" y2="38" stroke="#1e3a5f" stroke-width="1"/>
+          <circle cx="22" cy="19" r="6" fill="#ff5f56"/>
+          <circle cx="42" cy="19" r="6" fill="#ffbd2e"/>
+          <circle cx="62" cy="19" r="6" fill="#27c93f"/>
+          <text x="460" y="23" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">kiran@netpulse-noc  —  ~/live-diagnostics</text>
+          <circle cx="845" cy="19" r="4.5" fill="#22c55e">
+            <animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/>
+          </circle>
+          <text x="858" y="23" fill="#4ade80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600">ONLINE</text>
+          <g stroke="#38bdf8" stroke-opacity="0.06" stroke-width="1">
+            <line x1="0" y1="90" x2="920" y2="90"/>
+            <line x1="0" y1="145" x2="920" y2="145"/>
+            <line x1="0" y1="200" x2="920" y2="200"/>
+            <line x1="0" y1="255" x2="920" y2="255"/>
+          </g>
+          <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5">
+            <text x="28" y="72" fill="#38bdf8">$ <tspan fill="#e2e8f0">netpulse --check-stack</tspan></text>
+            <text x="44" y="102" fill="#7dd3fc">├─ <tspan fill="#94a3b8">INFRA/VPN :</tspan> <tspan fill="#f8fafc">FortiGate &amp; SonicWall IPsec / SSL VPN</tspan> <tspan fill="#4ade80">[OK]</tspan></text>
+            <text x="44" y="128" fill="#7dd3fc">├─ <tspan fill="#94a3b8">AUTOMATION:</tspan> <tspan fill="#f8fafc">PowerShell &amp; Python Windows Monitoring</tspan> <tspan fill="#4ade80">[OK]</tspan></text>
+            <text x="44" y="154" fill="#7dd3fc">├─ <tspan fill="#94a3b8">FRONTEND  :</tspan> <tspan fill="#f8fafc">React • TypeScript • Vite • Tailwind CSS</tspan> <tspan fill="#4ade80">[OK]</tspan></text>
+            <text x="44" y="180" fill="#7dd3fc">└─ <tspan fill="#94a3b8">UPTIME    :</tspan> <tspan fill="#f8fafc">TCP:443 fallback + RDP quick-launch active</tspan> <tspan fill="#38bdf8">[SYNC]</tspan></text>
+            <text x="28" y="216" fill="#38bdf8">$ <tspan fill="#e2e8f0">ping creativity.dev -c 4</tspan></text>
+            <text x="44" y="242" fill="#94a3b8">64 bytes from kirankumarwq: <tspan fill="#38bdf8">latency=12ms</tspan>  <tspan fill="#4ade80">packet_loss=0%</tspan>  status=<tspan fill="#fbbf24">building</tspan><tspan fill="#38bdf8">_</tspan>
+              <animate attributeName="opacity" values="0.78;1;0.78" dur="2.8s" repeatCount="indefinite"/>
+            </text>
+          </g>
+          <line x1="28" y1="276" x2="892" y2="276" stroke="#1e3a5f" stroke-width="2" stroke-linecap="round"/>
+          <rect x="-180" y="274" width="180" height="4" rx="2" fill="url(#pulseLine)">
+            <animate attributeName="x" from="-180" to="920" dur="3.2s" repeatCount="indefinite"/>
+          </rect>
+          <circle cx="0" cy="276" r="3.5" fill="#7dd3fc">
+            <animate attributeName="cx" from="28" to="892" dur="3.2s" repeatCount="indefinite"/>
+            <animate attributeName="opacity" values="0;1;1;0" dur="3.2s" repeatCount="indefinite"/>
+          </circle>
+        </g>
+      </svg>
+    </div>
+
+    <h2>🛠️ Tech Stack &amp; Tools</h2>
+    <p class="center"><b>IT Infrastructure &amp; Networking</b></p>
+    <div class="pill-row">
+      <span class="pill" style="background:#0078D6;">Windows 10/11</span>
+      <span class="pill" style="background:#EE3124;">FortiGate</span>
+      <span class="pill" style="background:#F6821F;">SonicWall</span>
+      <span class="pill" style="background:#0369a1;">IPsec / SSL VPN</span>
+      <span class="pill" style="background:#1E293B;color:#38bdf8;">Remote Desktop</span>
+      <span class="pill" style="background:#EF443B;">AnyDesk</span>
+    </div>
+
+    <p class="center"><b>Scripting &amp; Languages</b></p>
+    <div class="pill-row">
+      <span class="pill" style="background:#5391FE;">PowerShell</span>
+      <span class="pill" style="background:#3776AB;color:#ffdd54;">Python</span>
+      <span class="pill" style="background:#F7DF1E;color:#000;">JavaScript</span>
+      <span class="pill" style="background:#3178C6;">TypeScript</span>
+      <span class="pill" style="background:#ED8B00;">Java</span>
+      <span class="pill" style="background:#CC2927;">SQL</span>
+      <span class="pill" style="background:#512BD4;">Visual Basic</span>
+    </div>
+
+    <p class="center"><b>Frontend &amp; Design</b></p>
+    <div class="pill-row">
+      <span class="pill" style="background:#20232A;color:#61DAFB;">React</span>
+      <span class="pill" style="background:#646CFF;">Vite</span>
+      <span class="pill" style="background:#06B6D4;">Tailwind CSS</span>
+      <span class="pill" style="background:#E34F26;">HTML5</span>
+      <span class="pill" style="background:#1572B6;">CSS3</span>
+      <span class="pill" style="background:#F24E1E;">Figma</span>
+      <span class="pill" style="background:#0055FF;">Framer</span>
+    </div>
+
+    <p class="center"><b>Platforms &amp; Tools</b></p>
+    <div class="pill-row">
+      <span class="pill" style="background:#121013;border:1px solid #374151;">GitHub</span>
+      <span class="pill" style="background:#FFCA28;color:#000;">Firebase</span>
+      <span class="pill" style="background:#21759B;">WordPress</span>
+      <span class="pill" style="background:#111827;border:1px solid #374151;">Notion</span>
+      <span class="pill" style="background:#00C4CC;">Canva</span>
+      <span class="pill" style="background:#3DDC84;color:#000;">Android Studio</span>
+    </div>
+
+    <h2>🔥 Featured Projects</h2>
+    <table class="projects-grid">
+      <tr>
+        <td colspan="2" class="hero">
+          <h3>📡 NetPulse NOC Pro — Multi-Branch Network Monitoring Dashboard</h3>
+          <p>Custom Windows Python agent and web dashboard for monitoring multi-branch internet uptime, public/local IP &amp; ISP status, and active LAN workstations. Features TCP:443 fallback when ICMP is blocked, Windows tray outage alerts, auto-installer scripts, quick RDP/SSL VPN launch (FortiClient &amp; SonicWall NetExtender), and exportable CSV/HTML/JSON reports.</p>
+          <div class="pill-row" style="justify-content:flex-start;">
+            <span class="pill sm" style="background:#3776AB;color:#ffdd54;">Python</span>
+            <span class="pill sm" style="background:#5391FE;">PowerShell</span>
+            <span class="pill sm" style="background:#E34F26;">HTML5</span>
+            <span class="pill sm" style="background:#1572B6;">CSS3</span>
+            <span class="pill sm" style="background:#F7DF1E;color:#000;">JavaScript</span>
+          </div>
+          <div class="pill-row" style="justify-content:flex-start;margin-bottom:0;">
+            <a class="pill" style="background:#0369a1;" href="https://kirankumarwq.github.io/kirankumarwq/" target="_blank">View on Portfolio</a>
+            <a class="pill" style="background:#1f2937;border:1px solid #374151;" href="https://github.com/kirankumarwq?tab=repositories" target="_blank">Explore Repos</a>
+          </div>
+        </td>
+      </tr>
+      <tr>
+        <td width="50%">
+          <h3>🛍️ Ecommerce Website</h3>
+          <p>Modern, responsive e-commerce web application built with React, TypeScript, Vite, and Tailwind CSS, featuring reusable components and a smooth shopping UI.</p>
+          <div class="pill-row" style="justify-content:flex-start;">
+            <span class="pill sm" style="background:#61DAFB;color:#000;">React</span>
+            <span class="pill sm" style="background:#3178C6;">TypeScript</span>
+            <span class="pill sm" style="background:#646CFF;">Vite</span>
+            <span class="pill sm" style="background:#06B6D4;">Tailwind CSS</span>
+          </div>
+          <div class="pill-row" style="justify-content:flex-start;margin-bottom:0;">
+            <a class="pill" style="background:#0369a1;" href="https://kirankumarwq.github.io/Ecommerce_website-/" target="_blank">Live Demo</a>
+            <a class="pill" style="background:#1f2937;border:1px solid #374151;" href="https://github.com/kirankumarwq/Ecommerce_website-" target="_blank">Source Code</a>
+          </div>
+        </td>
+        <td width="50%">
+          <h3>🍋 Little Lemon Restaurant Website</h3>
+          <p>Responsive front-end capstone project for a modern restaurant, built with React and focused on usability, accessibility, and clean performance.</p>
+          <div class="pill-row" style="justify-content:flex-start;">
+            <span class="pill sm" style="background:#61DAFB;color:#000;">React</span>
+            <span class="pill sm" style="background:#F7DF1E;color:#000;">JavaScript</span>
+            <span class="pill sm" style="background:#E34F26;">HTML5</span>
+            <span class="pill sm" style="background:#1572B6;">CSS3</span>
+          </div>
+          <div class="pill-row" style="justify-content:flex-start;margin-bottom:0;">
+            <a class="pill" style="background:#0369a1;" href="https://kirankumarwq.github.io/Little_Lemon_website/" target="_blank">Live Demo</a>
+            <a class="pill" style="background:#1f2937;border:1px solid #374151;" href="https://github.com/kirankumarwq/Little_Lemon_website" target="_blank">Source Code</a>
+          </div>
+        </td>
+      </tr>
+      <tr>
+        <td width="50%">
+          <h3>⏱️ ON.time Task Manager</h3>
+          <p>Responsive task management web app designed to organize, prioritize, and track daily tasks efficiently through a simple, intuitive interface.</p>
+          <div class="pill-row" style="justify-content:flex-start;">
+            <span class="pill sm" style="background:#F7DF1E;color:#000;">JavaScript</span>
+            <span class="pill sm" style="background:#E34F26;">HTML5</span>
+            <span class="pill sm" style="background:#1572B6;">CSS3</span>
+          </div>
+          <div class="pill-row" style="justify-content:flex-start;margin-bottom:0;">
+            <a class="pill" style="background:#0369a1;" href="https://kirankumarwq.github.io/On-Time/" target="_blank">Live Demo</a>
+            <a class="pill" style="background:#1f2937;border:1px solid #374151;" href="https://github.com/kirankumarwq/On-Time" target="_blank">Source Code</a>
+          </div>
+        </td>
+        <td width="50%">
+          <h3>📊 Franchise Management System</h3>
+          <p>Visual Basic &amp; SQL desktop solution built for inventory tracking, automated reporting, and streamlined franchise operations.</p>
+          <div class="pill-row" style="justify-content:flex-start;">
+            <span class="pill sm" style="background:#512BD4;">Visual Basic</span>
+            <span class="pill sm" style="background:#CC2927;">SQL</span>
+          </div>
+          <div class="pill-row" style="justify-content:flex-start;margin-bottom:0;">
+            <a class="pill" style="background:#1f2937;border:1px solid #374151;" href="https://github.com/kirankumarwq?tab=repositories" target="_blank">Explore Repos</a>
+          </div>
+        </td>
+      </tr>
+    </table>
+
+    <h2>🤝 Connect with Me</h2>
+    <div class="pill-row">
+      <a class="pill" style="background:#0A66C2;" href="https://linkedin.com/in/KiranKumar21" target="_blank">LinkedIn</a>
+      <a class="pill" style="background:#1f2937;border:1px solid #374151;" href="https://github.com/kirankumarwq" target="_blank">GitHub</a>
+      <a class="pill" style="background:#111827;border:1px solid #374151;" href="https://medium.com/@Kiran-Kumar" target="_blank">Medium</a>
+      <a class="pill" style="background:#EA4335;" href="mailto:kirankumar21200211@gmail.com">Let's Talk</a>
+    </div>
+
+    <p class="quote">💡 "Quality is not an act, it is a habit." — Aristotle</p>
+
+    <!-- INLINE ANIMATED FOOTER SVG -->
+    <div class="banner-wrap" style="margin-bottom:0;">
+      <svg width="100%" viewBox="0 0 1200 120" fill="none" xmlns="http://www.w3.org/2000/svg" style="display:block;">
+        <defs>
+          <linearGradient id="footGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#0284c7"/>
+            <stop offset="50%" stop-color="#03396c"/>
+            <stop offset="100%" stop-color="#011627"/>
+          </linearGradient>
+        </defs>
+        <path d="M0,45 Q300,0 600,45 T1200,45 L1200,120 L0,120 Z" fill="url(#footGrad)">
+          <animate attributeName="d" dur="8s" repeatCount="indefinite"
+            values="M0,45 Q300,0 600,45 T1200,45 L1200,120 L0,120 Z;
+                    M0,35 Q300,75 600,35 T1200,45 L1200,120 L0,120 Z;
+                    M0,45 Q300,0 600,45 T1200,45 L1200,120 L0,120 Z" />
+        </path>
+        <path d="M0,65 Q300,25 600,65 T1200,65 L1200,120 L0,120 Z" fill="#38bdf8" fill-opacity="0.18">
+          <animate attributeName="d" dur="6s" repeatCount="indefinite"
+            values="M0,65 Q300,25 600,65 T1200,65 L1200,120 L0,120 Z;
+                    M0,55 Q300,90 600,55 T1200,65 L1200,120 L0,120 Z;
+                    M0,65 Q300,25 600,65 T1200,65 L1200,120 L0,120 Z" />
+        </path>
+        <text x="600" y="92" text-anchor="middle" fill="#bae6fd" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" opacity="0.85">Thanks for visiting!  •  Let's build something reliable &amp; impactful</text>
+      </svg>
+    </div>
+
+  </div>
+
+  <div class="footer-note">
+    Self-contained animated preview • Includes custom Live Network &amp; Stack Console and About Me portfolio image slot.
+  </div>
+</div>
+
+<script>
+  const btn = document.getElementById('themeToggle');
+  btn.addEventListener('click', () => {
+    const isLight = document.body.classList.toggle('light');
+    btn.textContent = isLight ? 'Switch to Dark Mode' : 'Switch to Light Mode';
+  });
+
+  const phrases = [
+    "IT Executive @ Varun Motors Pvt Ltd",
+    "Multi-Branch Networking, Firewalls & VPNs",
+    "Automating IT Workflows with PowerShell & Python",
+    "Building Monitoring Tools & Responsive Web UIs"
+  ];
+  let pi = 0, ci = 0, deleting = false;
+  const el = document.getElementById('typed');
+  function tick() {
+    const p = phrases[pi];
+    if (!deleting) {
+      el.textContent = p.slice(0, ++ci);
+      if (ci === p.length) { deleting = true; setTimeout(tick, 1400); return; }
+      setTimeout(tick, 42);
+    } else {
+      el.textContent = p.slice(0, --ci);
+      if (ci === 0) { deleting = false; pi = (pi + 1) % phrases.length; setTimeout(tick, 350); return; }
+      setTimeout(tick, 24);
+    }
+  }
+  tick();
+</script>
+
 </body>
 </html>
