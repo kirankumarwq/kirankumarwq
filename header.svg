@@ -1,0 +1,56 @@
+<svg width="100%" height="220" viewBox="0 0 1200 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#011627"/>
+      <stop offset="55%" stop-color="#03396c"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0.3"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Main Banner Shape with Bottom Wave -->
+  <path d="M0,0 L1200,0 L1200,155 Q900,220 600,155 T0,155 Z" fill="url(#bgGrad)">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite"
+      values="M0,0 L1200,0 L1200,155 Q900,220 600,155 T0,155 Z;
+              M0,0 L1200,0 L1200,165 Q900,120 600,170 T0,150 Z;
+              M0,0 L1200,0 L1200,155 Q900,220 600,155 T0,155 Z" />
+  </path>
+
+  <!-- Secondary Accent Wave -->
+  <path d="M0,145 Q300,200 600,150 T1200,145 L1200,175 Q900,230 600,175 T0,175 Z" fill="url(#waveGrad)">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite"
+      values="M0,145 Q300,200 600,150 T1200,145 L1200,175 Q900,230 600,175 T0,175 Z;
+              M0,155 Q300,125 600,165 T1200,155 L1200,180 Q900,140 600,185 T0,170 Z;
+              M0,145 Q300,200 600,150 T1200,145 L1200,175 Q900,230 600,175 T0,175 Z" />
+  </path>
+
+  <!-- Subtle Grid / Fiber Trace Accent Lines -->
+  <line x1="0" y1="42" x2="1200" y2="42" stroke="#38bdf8" stroke-opacity="0.12" stroke-width="1"/>
+  <line x1="0" y1="112" x2="1200" y2="112" stroke="#38bdf8" stroke-opacity="0.1" stroke-width="1"/>
+
+  <!-- Animated Fiber Pulse -->
+  <circle cx="0" cy="42" r="3" fill="#38bdf8" opacity="0.85">
+    <animate attributeName="cx" from="-20" to="1220" dur="5.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1200" cy="112" r="2.5" fill="#7dd3fc" opacity="0.7">
+    <animate attributeName="cx" from="1220" to="-20" dur="7s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Title -->
+  <text x="600" y="92" text-anchor="middle" fill="#ffffff"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="48" font-weight="700" letter-spacing="0.5">
+    Kiran Kumar A
+  </text>
+
+  <!-- Subtitle -->
+  <text x="600" y="130" text-anchor="middle" fill="#bae6fd"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+        font-size="16" font-weight="500" letter-spacing="0.4">
+    IT Executive  |  Network &amp; Systems Support  |  Front-End Developer
+  </text>
+</svg>

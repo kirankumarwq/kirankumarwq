@@ -1,0 +1,29 @@
+<svg width="100%" height="120" viewBox="0 0 1200 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="footGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="50%" stop-color="#03396c"/>
+      <stop offset="100%" stop-color="#011627"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M0,45 Q300,0 600,45 T1200,45 L1200,120 L0,120 Z" fill="url(#footGrad)">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite"
+      values="M0,45 Q300,0 600,45 T1200,45 L1200,120 L0,120 Z;
+              M0,35 Q300,75 600,35 T1200,45 L1200,120 L0,120 Z;
+              M0,45 Q300,0 600,45 T1200,45 L1200,120 L0,120 Z" />
+  </path>
+
+  <path d="M0,65 Q300,25 600,65 T1200,65 L1200,120 L0,120 Z" fill="#38bdf8" fill-opacity="0.18">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite"
+      values="M0,65 Q300,25 600,65 T1200,65 L1200,120 L0,120 Z;
+              M0,55 Q300,90 600,55 T1200,65 L1200,120 L0,120 Z;
+              M0,65 Q300,25 600,65 T1200,65 L1200,120 L0,120 Z" />
+  </path>
+
+  <text x="600" y="92" text-anchor="middle" fill="#bae6fd"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+        font-size="13" opacity="0.85">
+    Thanks for visiting!  •  Let's build something reliable &amp; impactful
+  </text>
+</svg>

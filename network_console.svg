@@ -1,0 +1,72 @@
+<svg width="100%" height="305" viewBox="0 0 920 305" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="nocBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#011627"/>
+      <stop offset="100%" stop-color="#07223a"/>
+    </linearGradient>
+    <linearGradient id="pulseLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="termClip">
+      <rect x="0" y="0" width="920" height="305" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#termClip)">
+    <!-- Terminal Background -->
+    <rect width="920" height="305" fill="url(#nocBg)" stroke="#1e3a5f" stroke-width="2" rx="12"/>
+
+    <!-- Top Chrome Bar -->
+    <rect width="920" height="38" fill="#0b1f33"/>
+    <line x1="0" y1="38" x2="920" y2="38" stroke="#1e3a5f" stroke-width="1"/>
+    <circle cx="22" cy="19" r="6" fill="#ff5f56"/>
+    <circle cx="42" cy="19" r="6" fill="#ffbd2e"/>
+    <circle cx="62" cy="19" r="6" fill="#27c93f"/>
+    <text x="460" y="23" text-anchor="middle" fill="#94a3b8"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+          font-size="13">kiran@netpulse-noc  —  ~/live-diagnostics</text>
+
+    <!-- Line 1: Live Status Pulse -->
+    <circle cx="845" cy="19" r="4.5" fill="#22c55e">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="858" y="23" fill="#4ade80"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+          font-size="11" font-weight="600">ONLINE</text>
+
+    <!-- Subtle Fiber Grid Background -->
+    <g stroke="#38bdf8" stroke-opacity="0.06" stroke-width="1">
+      <line x1="0" y1="90" x2="920" y2="90"/>
+      <line x1="0" y1="145" x2="920" y2="145"/>
+      <line x1="0" y1="200" x2="920" y2="200"/>
+      <line x1="0" y1="255" x2="920" y2="255"/>
+    </g>
+
+    <!-- Console Commands & Outputs -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5">
+      <text x="28" y="72" fill="#38bdf8">$ <tspan fill="#e2e8f0">netpulse --check-stack</tspan></text>
+
+      <text x="44" y="102" fill="#7dd3fc">├─ <tspan fill="#94a3b8">INFRA/VPN :</tspan> <tspan fill="#f8fafc">FortiGate &amp; SonicWall IPsec / SSL VPN</tspan> <tspan fill="#4ade80">[OK]</tspan></text>
+      <text x="44" y="128" fill="#7dd3fc">├─ <tspan fill="#94a3b8">AUTOMATION:</tspan> <tspan fill="#f8fafc">PowerShell &amp; Python Windows Monitoring</tspan> <tspan fill="#4ade80">[OK]</tspan></text>
+      <text x="44" y="154" fill="#7dd3fc">├─ <tspan fill="#94a3b8">FRONTEND  :</tspan> <tspan fill="#f8fafc">React • TypeScript • Vite • Tailwind CSS</tspan> <tspan fill="#4ade80">[OK]</tspan></text>
+      <text x="44" y="180" fill="#7dd3fc">└─ <tspan fill="#94a3b8">UPTIME    :</tspan> <tspan fill="#f8fafc">TCP:443 fallback + RDP quick-launch active</tspan> <tspan fill="#38bdf8">[SYNC]</tspan></text>
+
+      <text x="28" y="216" fill="#38bdf8">$ <tspan fill="#e2e8f0">ping creativity.dev -c 4</tspan></text>
+      <text x="44" y="242" fill="#94a3b8">64 bytes from kirankumarwq: <tspan fill="#38bdf8">latency=12ms</tspan>  <tspan fill="#4ade80">packet_loss=0%</tspan>  status=<tspan fill="#fbbf24">building</tspan><tspan fill="#38bdf8">_</tspan>
+        <animate attributeName="opacity" values="0.78;1;0.78" dur="2.8s" repeatCount="indefinite"/>
+      </text>
+    </g>
+
+    <!-- Live Fiber-Optic Signal Trace Bottom Strip -->
+    <line x1="28" y1="276" x2="892" y2="276" stroke="#1e3a5f" stroke-width="2" stroke-linecap="round"/>
+    <rect x="-180" y="274" width="180" height="4" rx="2" fill="url(#pulseLine)">
+      <animate attributeName="x" from="-180" to="920" dur="3.2s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="0" cy="276" r="3.5" fill="#7dd3fc">
+      <animate attributeName="cx" from="28" to="892" dur="3.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>
