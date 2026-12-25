@@ -30,7 +30,7 @@
 
 <a href="https://kirankumarwq.github.io/kirankumarwq/"><img align="right" src="portfolio-image.png" alt="Kiran Kumar A" width="195" /></a>
 
-I'm Kiran Kumar A, an IT Executive at Varun Motors Pvt Ltd (since September 2026) with a strong foundation in front-end web development. I manage multi-branch Windows 10/11 workstations, enterprise firewalls, and Site-to-Site/SSL VPN connectivity while building custom monitoring and automation tools to keep operations reliable.
+I'm Kiran Kumar A, an IT Executive at Varun Motors Pvt Ltd (since March 2026) with a strong foundation in front-end web development. I manage multi-branch Windows 10/11 workstations, enterprise firewalls, and Site-to-Site/SSL VPN connectivity while building custom monitoring and automation tools to keep operations reliable.
 
 Infrastructure & Security: FortiGate & SonicWall firewalls, IPsec / SSL VPNs, and remote support
 
